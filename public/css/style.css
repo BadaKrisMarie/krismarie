@@ -1,0 +1,348 @@
+/* --- Variables & Reset --- */
+:root {
+    --color-black: #1a1a1a;
+    --color-pink: #f7a6b0; /* Soft Blush Pink for elegance */
+    --color-light-gray: #f9f9f9;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Montserrat', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-black);
+    background-color: var(--color-light-gray);
+    line-height: 1.6;
+}
+
+/* --- Typography --- */
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    color: var(--color-black);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s ease;
+}
+
+/* --- Header & Navigation --- */
+.main-header {
+    background-color: var(--color-black);
+    color: var(--color-light-gray);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 1.8em;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: var(--color-pink);
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-nav ul li a {
+    padding: 10px 15px;
+    font-size: 0.95em;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+.main-nav ul li a:hover {
+    color: var(--color-pink);
+}
+
+/* --- Buttons (Elegant and Contrast) --- */
+.btn-primary, .btn-secondary, .btn-shop {
+    padding: 10px 25px;
+    border: 2px solid var(--color-pink);
+    border-radius: 0; /* Use sharp corners for a more modern, high-end look */
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.btn-primary {
+    background-color: var(--color-pink);
+    color: var(--color-black);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-black);
+    color: var(--color-pink);
+    border-color: var(--color-black);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--color-black);
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-black);
+    color: white;
+    border-color: var(--color-black);
+}
+
+.btn-shop {
+    background-color: transparent;
+    color: var(--color-pink);
+}
+
+.btn-shop:hover {
+    background-color: var(--color-pink);
+    color: var(--color-black);
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    background-color: var(--color-black);
+    color: var(--color-light-gray);
+    height: 80vh; /* Taller for dramatic effect */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 5%;
+}
+
+.hero-content {
+    max-width: 900px;
+}
+
+.hero-title {
+    font-size: 5em;
+    margin-bottom: 25px;
+    color: white; /* Contrast with the pink subtitle */
+}
+
+.hero-subtitle {
+    font-size: 1.3em;
+    margin-bottom: 50px;
+    font-weight: 400;
+    color: var(--color-pink);
+}
+
+/* --- Featured Products --- */
+.featured-products {
+    padding: 100px 5%;
+    text-align: center;
+}
+
+.featured-products h2 {
+    font-size: 3em;
+    margin-bottom: 60px;
+    border-bottom: 1px solid var(--color-pink);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.product-card {
+    background-color: white;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94); /* Smooth, elegant hover */
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.product-image {
+    width: 100%;
+    height: 350px; 
+    margin-bottom: 20px;
+    opacity: 0.8; /* Subtle look */
+}
+
+.product-card h3 {
+    font-size: 1.6em;
+    margin-bottom: 10px;
+    color: var(--color-black);
+}
+
+.price {
+    color: var(--color-pink);
+    font-family: var(--font-heading);
+    font-size: 1.4em;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* --- CTA Section (Minimalist Footer Call) --- */
+.cta-section {
+    background-color: var(--color-pink);
+    color: var(--color-black);
+    padding: 80px 5%;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.cta-section h2 {
+    color: var(--color-black);
+    font-size: 3.5em;
+    margin-bottom: 20px;
+}
+
+.cta-section p {
+    font-size: 1.2em;
+    margin-bottom: 40px;
+}
+
+.subscribe-form input {
+    padding: 15px;
+    width: 350px;
+    max-width: 80%;
+    margin-right: 15px;
+    border: none;
+    border-radius: 0;
+    font-size: 1em;
+    color: var(--color-black);
+}
+
+.cta-section .btn-primary {
+    background-color: var(--color-black);
+    color: white;
+    border-color: var(--color-black);
+}
+
+.cta-section .btn-primary:hover {
+    background-color: white;
+    color: var(--color-black);
+}
+
+/* --- Footer --- */
+footer {
+    background-color: var(--color-black);
+    color: #444; /* Dark gray for a low-key, professional look */
+    text-align: center;
+    padding: 30px;
+    font-size: 0.9em;
+}
+
+/* --- Media Queries for Responsiveness --- */
+@media (max-width: 768px) {
+    .main-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .main-nav ul {
+        flex-direction: column;
+        margin-top: 10px;
+    }
+    .main-nav ul li a {
+        padding: 5px 0;
+    }
+    .hero-title {
+        font-size: 3em;
+    }
+    .subscribe-form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .subscribe-form input {
+        margin: 0 0 15px 0;
+        width: 100%;
+    }
+}
+@push('styles')
+<style>
+/* --- Product Grid --- */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+/* --- Product Card --- */
+.product-card {
+    background-color: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    /* FIX: Added min-height to ensure the card's structure is maintained even if content/image fails */
+    min-height: 450px; 
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+/* --- Product Image (Square) --- */
+.product-image {
+    width: 100%;
+    /* FIX: Using padding-top trick for a robust 1:1 square that doesn't rely solely on aspect-ratio */
+    padding-top: 100%; 
+    position: relative; /* To contain the absolute image */
+    overflow: hidden;
+    /* background-color: #eee; /* Optional: Fallback background color */
+}
+
+.product-image img {
+    /* FIX: Absolute positioning inside the padded container */
+    position: absolute; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05); /* subtle zoom on hover */
+}
+
+/* --- Product Info --- */
+.product-info {
+    padding: 15px 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+/* ... rest of .product-info styles ... */
+
+.product-info p.desc {
+    font-size: 0.95em;
+    color: #555;
+    margin-bottom: 10px;
+    text-align: center;
+    flex-grow: 1; /* Retained this, it's good for aligning buttons */
+}
+/* ... rest of styles ... */
+</style>
+@endpush
